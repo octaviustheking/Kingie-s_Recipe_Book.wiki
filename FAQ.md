@@ -15,4 +15,7 @@
 ## How can I Contact You(Legend)
    There are two ways you can contact me(Legend): The first way to contact me(Legend) is to call me. My phone number is 123-456-7890. The other way is to ask Babysitter, and she will contact me.
 
+## What is the Current Version?
+   The current version is v.alpha.3.0.1. It includes 5 recipes.
+
 ### Get Kingie's Recipe Book for Free Now!
